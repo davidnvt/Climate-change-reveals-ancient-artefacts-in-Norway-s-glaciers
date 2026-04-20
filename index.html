@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>IELTS Reading: Climate change & ancient artefacts | Academic Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --bg-body: #f0f4fa;
+            --text-primary: #1a2c3e;
+            --accent: #2c5f6e;
+            --accent-light: #e0f0ea;
+            --border-light: #e9edf2;
+            --quiz-bg: #ffffff;
+            --card-shadow: 0 8px 20px rgba(0,0,0,0.04);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #eef2f9;
+            height: 100vh;
+            overflow: hidden;
+            font-size: 0.8rem;
+            color: #1e2f3c;
+        }
+        .dashboard {
+            display: flex;
+            height: 100%;
+            width: 100%;
+        }
+        .reading-section {
+            width: 50%;
+            background: #fff;
+            overflow-y: auto;
+            padding: 1.6rem 1.8rem;
+            border-right: 1px solid var(--border-light);
+            box-shadow: 2px 0 12px rgba(0,0,0,0.02);
+        }
+        .quiz-section {
+            width: 50%;
+            background: #f8fafd;
+            overflow-y: auto;
+            padding: 1.6rem 1.5rem;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e9ecef;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b9c4cf;
+            border-radius: 10px;
+        }
+        h1 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f3b4c, #1b5e6e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.2rem;
+        }
+        .passage-sub {
+            font-size: 0.75rem;
+            color: #4a6272;
+            margin-bottom: 1rem;
+            border-left: 3px solid var(--accent);
+            padding-left: 12px;
+            font-style: italic;
+        }
+        .brand-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #f1f5f9;
+            padding: 5px 14px;
+            border-radius: 60px;
+            font-weight: 500;
+            font-size: 0.7rem;
+            color: #1e5f7a;
+            text-decoration: none;
+            transition: 0.2s;
+            margin-bottom: 1rem;
+        }
+        .badge-passage {
+            background: #eef2fa;
+            padding: 5px 12px;
+            border-radius: 60px;
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: #2c5a6e;
+        }
+        p {
+            font-family: 'Merriweather', serif;
+            font-size: 0.75rem;
+            line-height: 1.65;
+            margin-bottom: 0.9rem;
+            text-align: justify;
+        }
+        .section-letter {
+            font-weight: 800;
+            font-family: 'Inter', sans-serif;
+            color: #1e6f5c;
+            background: #eaf8f2;
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            margin-right: 8px;
+        }
+        .quiz-card {
+            background: var(--quiz-bg);
+            border-radius: 22px;
+            margin-bottom: 24px;
+            padding: 1.1rem 1.3rem;
+            box-shadow: var(--card-shadow);
+            border: 1px solid #eef2f8;
+        }
+        .section-title {
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+            color: #1f3e48;
+            border-left: 4px solid var(--accent);
+            padding-left: 10px;
+        }
+        .info-note {
+            background: #f0f4fa;
+            padding: 10px;
+            border-radius: 18px;
+            margin-bottom: 14px;
+            font-size: 0.7rem;
+        }
+        .match-item {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .match-statement {
+            flex: 3;
+            font-size: 0.75rem;
+            font-weight: 500;
+            background: #faf9fe;
+            padding: 6px 12px;
+            border-radius: 18px;
+        }
+        .match-select {
+            width: 140px;
+            padding: 6px 8px;
+            border-radius: 40px;
+            border: 1px solid #cbd5e1;
+            background: white;
+            font-size: 0.7rem;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .summary-input {
+            display: inline-block;
+            width: 130px;
+            margin: 0 5px;
+            vertical-align: middle;
+        }
+        .summary-input input {
+            width: 100%;
+            padding: 5px 8px;
+            font-size: 0.7rem;
+            border-radius: 40px;
+            border: 1.5px solid #d0dae5;
+            text-align: center;
+            background: white;
+            font-weight: 500;
+        }
+        .mc-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 10px 0 8px;
+        }
+        .mc-option {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: #fefef7;
+            padding: 5px 12px;
+            border-radius: 40px;
+            border: 1px solid #e2e8f0;
+        }
+        .mc-option label {
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+        .limit-note {
+            font-size: 0.65rem;
+            color: #6b7a86;
+            margin-top: 4px;
+            font-style: italic;
+        }
+        .btn-submit {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 44px;
+            font-weight: 700;
+            font-size: 0.75rem;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.2s;
+            margin-top: 12px;
+            box-shadow: 0 2px 6px rgba(30,111,92,0.2);
+        }
+        .btn-submit:hover {
+            background: #1d4856;
+            transform: scale(0.98);
+        }
+        .score-area {
+            background: linear-gradient(105deg, #1f3e48, #17323b);
+            border-radius: 40px;
+            padding: 10px 18px;
+            margin-bottom: 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+        .reset-quiz {
+            background: rgba(255,255,245,0.2);
+            border: none;
+            color: white;
+            border-radius: 40px;
+            padding: 5px 14px;
+            cursor: pointer;
+            font-size: 0.7rem;
+            transition: 0.2s;
+        }
+        .reset-quiz:hover {
+            background: rgba(255,255,245,0.35);
+        }
+        .explanation-box {
+            background: #eef2f9;
+            border-radius: 16px;
+            padding: 10px 14px;
+            font-size: 0.7rem;
+            margin-top: 8px;
+            margin-bottom: 8px;
+            border-left: 4px solid var(--accent);
+            display: none;
+            line-height: 1.45;
+        }
+        .explanation-box.show {
+            display: block;
+        }
+        .word-detail {
+            background: #fff2df;
+            border-radius: 12px;
+            padding: 5px 10px;
+            margin-top: 6px;
+            font-size: 0.65rem;
+        }
+        hr {
+            margin: 14px 0;
+            border-color: #e2e9f0;
+        }
+        .summary-heading {
+            font-weight: 700;
+            margin-bottom: 10px;
+            font-size: 0.75rem;
+            text-align: center;
+            color: #1f3e48;
+            background: #eef2fa;
+            display: inline-block;
+            width: auto;
+            padding: 4px 14px;
+            border-radius: 30px;
+        }
+        @media (max-width: 950px) {
+            body { overflow: auto; height: auto; }
+            .dashboard { flex-direction: column; }
+            .reading-section, .quiz-section { width: 100%; height: auto; border-right: none; }
+        }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <!-- LEFT: READING PASSAGE -->
+    <div class="reading-section">
+        <div>
+            <h1><i class="fas fa-mountain"></i> Climate change reveals ancient artefacts in Norway's glaciers</h1>
+            <div class="passage-sub">Melting ice uncovers 6,000 years of history — from Viking arrows to forgotten trade routes</div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 1rem;">
+                <a href="https://www.facebook.com/nvtielts/" target="_blank" class="brand-link"><i class="fab fa-facebook"></i> Nguyễn Văn Thắng</a>
+                <span class="badge-passage"><i class="fas fa-paragraph"></i> 8 sections (A–H)</span>
+            </div>
+        </div>
+
+        <!-- Passage sections A-H -->
+        <p><strong class="section-letter">A.</strong> Well above the treeline in Norway's highest mountains, ancient fields of ice are shrinking as Earth's climate warms. As the ice has vanished, it has been giving up the treasures it has preserved in cold storage for the last 6,000 years -- items such as ancient arrows and skis from Viking Age traders. And those artefacts have provided archaeologists with some surprising insights into how ancient Norwegians made their livings.</p>
+        <p><strong class="section-letter">B.</strong> Organic materials like textiles and hides are relatively rare finds at archaeological sites. This is because unless they're protected from the microorganisms that cause decay, they tend not to last long. Extreme cold is one reliable way to keep artefacts relatively fresh for a few thousand years, but once thawed out, these materials experience degradation relatively swiftly. With climate change shrinking ice cover around the world, glacial archaeologists need to race the clock to find newly revealed artefacts, preserve them, and study them. If something fragile dries and is windblown it might very soon be lost to science, or an arrow might be exposed and then covered again by the next snow and remain well-preserved. The unpredictability means that glacial archaeologists have to be systematic in their approach to fieldwork.</p>
+        <p><strong class="section-letter">C.</strong> Over a nine-year period, a team of archaeologists, which included Lars Pilø of Oppland County Council, Norway, and James Barrett of the McDonald Institute for Archaeological Research, surveyed patches of ice in Oppland, an area of south-central Norway that is home to some of the country's highest mountains. Reindeer once congregated on these icy patches in the later summer months to escape biting insects, and from the late Stone Age, hunters followed. In addition, trade routes threaded through the mountain passes of Oppland, linking settlements in Norway to the rest of Europe. The slow but steady movement of glaciers tends to destroy anything at their bases, so the team focused on stationary patches of ice, mostly above 1,400 metres. That ice is found amid fields of frost-weathered boulders, fallen rocks, and exposed bedrock that for nine months of the year is buried beneath snow. 'Fieldwork is hard work -- hiking with all our equipment, often camping on permafrost -- but very rewarding. You're rescuing the archaeology, bringing the melting ice to wider attention, discovering a unique environmental history and really connecting with the natural environment,' says Barrett.</p>
+        <p><strong class="section-letter">D.</strong> At the edges of the contracting ice patches, archaeologists found more than 2,000 artefacts, which formed a material record that ran from 4,000 BCE to the beginnings of the Renaissance in the 14th century. Many of the artefacts are associated with hunting. Hunters would have easily misplaced arrows and they often discarded broken bows rather than take them all the way home. Other items could have been used by hunters traversing the high mountain passes of Oppland: all-purpose items like tools, skis, and horse tack.</p>
+        <p><strong class="section-letter">E.</strong> Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region -- such as periods of cooling or warming -- and major social and economic shifts -- such as the growth of farming settlements and the spread of international trade networks leading up to the Viking Age. They found that some periods had produced lots of artefacts, which indicates that people had been pretty active in the mountains during those times. But there were few or no signs of activity during other periods.</p>
+        <p><strong class="section-letter">F.</strong> What was surprising, according to Barrett, was the timing of these periods. Oppland's mountains present daunting terrain and in periods of extreme cold, glaciers could block the higher mountain passes and make travel in the upper reaches of the mountains extremely difficult. Archaeologists assumed people would stick to lower elevations during a time like the Late Antique Little Ice Age, a short period of deeper-than-usual cold from about 536-600 CE. But it turned out that hunters kept regularly venturing into the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there. 'Remarkably, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to supplement failing agricultural harvests in times of low temperatures,' says Barrett. A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to make up for those losses.</p>
+        <p><strong class="section-letter">G.</strong> Many of the artefacts Barrett's team recovered date from the beginning of the Viking Age, the 700s through to the 900s CE. Trade networks connecting Scandinavia with Europe and the Middle East were expanding around this time. Although we usually think of ships when we think of Scandinavian expansion, these recent discoveries show that plenty of goods travelled on overland routes, like the mountain passes of Oppland. And growing Norwegian towns, along with export markets, would have created a booming demand for hides to fight off the cold, as well as antlers to make useful things like combs. Business must have been good for hunters.</p>
+        <p><strong class="section-letter">H.</strong> Norway's mountains are probably still hiding a lot of history -- and prehistory -- in remote ice patches. When Barrett's team looked at the dates for their sample of 153 artefacts, they noticed a gap with almost no artefacts from about 3,800 to 2,200 BCE. In fact, archaeological finds from that period are rare all over Norway. The researchers say that could be because many of those artefacts have already disintegrated or are still frozen in the ice. That means archaeologists could be extracting some of those artefacts from retreating ice in years to come.</p>
+    </div>
+
+    <!-- RIGHT: QUIZ SECTION -->
+    <div class="quiz-section">
+        <div class="score-area">
+            <span><i class="fas fa-chart-line"></i> IELTS READING SCORE (Q14–26)</span>
+            <span id="scoreDisplay">0 / 13</span>
+            <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+        </div>
+        <div id="quiz-container">
+            <!-- Questions 14–19: Matching sections -->
+            <div class="quiz-card">
+                <div class="section-title">📌 Questions 14–19</div>
+                <div class="info-note">
+                    Reading Passage has eight sections, <strong>A–H</strong>. Which section contains the following information?<br>
+                    Write the correct letter, <strong>A–H</strong>, in boxes 14–19.
+                </div>
+                <div id="match-list">
+                    <div class="match-item">
+                        <div class="match-statement"><strong>14.</strong> an explanation for weapons being left behind in the mountains</div>
+                        <select class="match-select" data-q="14"><option value="">— Select —</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select>
+                    </div>
+                    <div id="exp-14" class="explanation-box"></div>
+                    <div class="match-item">
+                        <div class="match-statement"><strong>15.</strong> a reference to the physical difficulties involved in an archaeological expedition</div>
+                        <select class="match-select" data-q="15"><option value="">— Select —</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select>
+                    </div>
+                    <div id="exp-15" class="explanation-box"></div>
+                    <div class="match-item">
+                        <div class="match-statement"><strong>16.</strong> an explanation of why less food may have been available</div>
+                        <select class="match-select" data-q="16"><option value="">— Select —</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select>
+                    </div>
+                    <div id="exp-16" class="explanation-box"></div>
+                    <div class="match-item">
+                        <div class="match-statement"><strong>17.</strong> a reference to the possibility of future archaeological discoveries</div>
+                        <select class="match-select" data-q="17"><option value="">— Select —</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select>
+                    </div>
+                    <div id="exp-17" class="explanation-box"></div>
+                    <div class="match-item">
+                        <div class="match-statement"><strong>18.</strong> examples of items that would have been traded</div>
+                        <select class="match-select" data-q="18"><option value="">— Select —</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select>
+                    </div>
+                    <div id="exp-18" class="explanation-box"></div>
+                    <div class="match-item">
+                        <div class="match-statement"><strong>19.</strong> a reference to the pressure archaeologists are under to work quickly</div>
+                        <select class="match-select" data-q="19"><option value="">— Select —</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select>
+                    </div>
+                    <div id="exp-19" class="explanation-box"></div>
+                </div>
+            </div>
+
+            <!-- Questions 20–22: Summary completion -->
+            <div class="quiz-card">
+                <div class="section-title">📝 Questions 20–22</div>
+                <div class="info-note">
+                    Complete the summary. Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.
+                </div>
+                <div class="summary-heading">🏔️ Glacial archaeology in Oppland</div>
+                <div style="font-size:0.73rem; line-height:1.55; margin-top: 12px;">
+                    Organic materials such as animal skins and textiles are not discovered very often at archaeological sites. They have little protection against 
+                    <span class="summary-input"><input type="text" id="inp-20" placeholder="20"></span> which means that they decay relatively quickly. But this is not always the case. If temperatures are low enough, fragile artefacts can be preserved for thousands of years.<br><br>
+                    A team of archaeologists have been working in the mountains in Oppland in Norway to recover artefacts revealed by shrinking ice cover. In the past, there were trade routes through these mountains and 
+                    <span class="summary-input"><input type="text" id="inp-21" placeholder="21"></span> gathered there in the summer months to avoid being attacked by 
+                    <span class="summary-input"><input type="text" id="inp-22" placeholder="22"></span> on lower ground. The people who used these mountains left things behind and it is those objects that are of interest to archaeologists.
+                </div>
+                <div id="exp-summary" class="explanation-box"></div>
+            </div>
+
+            <!-- Questions 23–24: TWO letters -->
+            <div class="quiz-card">
+                <div class="section-title">🔍 Questions 23 & 24</div>
+                <div class="info-note">Choose <strong>TWO letters</strong>, A-E. Write the correct letters in boxes 23 and 24.</div>
+                <div style="font-weight: 600; margin: 6px 0;">Which TWO of the following statements does the writer make about the discoveries of Barrett's team?</div>
+                <div class="mc-group" id="mc1-group">
+                    <div class="mc-option"><input type="checkbox" value="A" id="mc1_A"> <label for="mc1_A">A. Artefacts found in the higher mountain passes were limited to skiing equipment.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="B" id="mc1_B"> <label for="mc1_B">B. Hunters went into the mountains even during periods of extreme cold.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="C" id="mc1_C"> <label for="mc1_C">C. The number of artefacts from certain time periods was relatively low.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="D" id="mc1_D"> <label for="mc1_D">D. Radiocarbon dating of artefacts produced some unreliable results.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="E" id="mc1_E"> <label for="mc1_E">E. More artefacts were found in Oppland than at any other mountain site.</label></div>
+                </div>
+                <div class="limit-note">⚠️ You may select at most <strong>two</strong> options for this question.</div>
+                <div id="exp-23-24" class="explanation-box"></div>
+            </div>
+
+            <!-- Questions 25–26: TWO letters (Viking Age) -->
+            <div class="quiz-card">
+                <div class="section-title">⚓ Questions 25 & 26</div>
+                <div class="info-note">Choose <strong>TWO letters</strong>, A-E. Write the correct letters in boxes 25 and 26.</div>
+                <div style="font-weight: 600; margin: 6px 0;">Which TWO of the following statements does the writer make about the Viking Age?</div>
+                <div class="mc-group" id="mc2-group">
+                    <div class="mc-option"><input type="checkbox" value="A" id="mc2_A"> <label for="mc2_A">A. Hunters at this time benefited from an increased demand for goods.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="B" id="mc2_B"> <label for="mc2_B">B. The beginning of the period saw the greatest growth in the wealth of Vikings.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="C" id="mc2_C"> <label for="mc2_C">C. Vikings did not rely on ships alone to transport goods.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="D" id="mc2_D"> <label for="mc2_D">D. Norwegian towns at this time attracted traders from around the world.</label></div>
+                    <div class="mc-option"><input type="checkbox" value="E" id="mc2_E"> <label for="mc2_E">E. Vikings were primarily interested in their trading links with the Middle East.</label></div>
+                </div>
+                <div class="limit-note">⚠️ You may select at most <strong>two</strong> options for this question.</div>
+                <div id="exp-25-26" class="explanation-box"></div>
+            </div>
+
+            <button id="submitBtn" class="btn-submit">✅ Check Answers & Show Explanations</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // CORRECT ANSWERS
+    const CORRECT = {
+        q14: "D", q15: "C", q16: "F", q17: "H", q18: "G", q19: "B",
+        q20: "microorganisms", q21: "reindeer", q22: "insects",
+        mc1_correct: ["B", "C"],
+        mc2_correct: ["A", "C"]
+    };
+
+    let submitted = false;
+
+    // Helper: limit checkbox selection to max 2 in a group
+    function setupMaxCheckboxGroup(groupId, max = 2) {
+        const container = document.getElementById(groupId);
+        if (!container) return;
+        const checkboxes = container.querySelectorAll('input[type="checkbox"]');
+        checkboxes.forEach(cb => {
+            cb.addEventListener('change', function() {
+                const checked = container.querySelectorAll('input[type="checkbox"]:checked');
+                if (checked.length > max) {
+                    this.checked = false;
+                    alert(`You can only select up to ${max} options for this question.`);
+                }
+            });
+        });
+    }
+
+    function getSelectedMC(groupId) {
+        let selected = [];
+        document.querySelectorAll(`#${groupId} input[type="checkbox"]:checked`).forEach(cb => {
+            selected.push(cb.value);
+        });
+        return selected;
+    }
+
+    function getMatchAnswer(qNum) {
+        const sel = document.querySelector(`.match-select[data-q="${qNum}"]`);
+        return sel ? sel.value : "";
+    }
+
+    function collectAnswers() {
+        return {
+            q14: getMatchAnswer(14), q15: getMatchAnswer(15), q16: getMatchAnswer(16),
+            q17: getMatchAnswer(17), q18: getMatchAnswer(18), q19: getMatchAnswer(19),
+            q20: document.getElementById("inp-20")?.value.trim().toLowerCase() || "",
+            q21: document.getElementById("inp-21")?.value.trim().toLowerCase() || "",
+            q22: document.getElementById("inp-22")?.value.trim().toLowerCase() || "",
+            mc1: getSelectedMC("mc1-group"),
+            mc2: getSelectedMC("mc2-group")
+        };
+    }
+
+    function getMatchExplanation(qNum, userAns, correctAns) {
+        const details = {
+            14: "Section D explains that hunters 'misplaced arrows' and 'discarded broken bows' rather than carrying them home → weapons left behind.",
+            15: "Section C mentions 'fieldwork is hard work -- hiking with all our equipment, often camping on permafrost' → physical difficulties.",
+            16: "Section F states 'widespread crop failures' due to cold climate, meaning less food from farming → explanation of less food availability.",
+            17: "Section H says mountains 'are probably still hiding a lot of history' and 'archaeologists could be extracting some of those artefacts from retreating ice in years to come' → future discoveries.",
+            18: "Section G lists traded items: 'hides' and 'antlers' → examples of traded goods.",
+            19: "Section B: 'glacial archaeologists need to race the clock to find newly revealed artefacts' → pressure to work quickly."
+        };
+        const status = (userAns === correctAns) ? "✅ Correct" : "❌ Incorrect";
+        return `<strong>${status}</strong><br>Your answer: ${userAns || "none"} | Correct: ${correctAns}<br><br><strong>📖 Explanation:</strong> ${details[qNum]}`;
+    }
+
+    function evaluateQuiz() {
+        if (submitted) return;
+        const user = collectAnswers();
+        let totalScore = 0;
+
+        // Q14-19 matching
+        for (let i = 14; i <= 19; i++) {
+            const q = `q${i}`;
+            const correct = CORRECT[q];
+            const userAns = user[q];
+            const isCorrect = (userAns === correct);
+            if (isCorrect) totalScore++;
+            const expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) {
+                expDiv.innerHTML = getMatchExplanation(i, userAns, correct);
+                expDiv.classList.add("show");
+            }
+        }
+
+        // Summary 20-22
+        let summaryCorrectCount = 0;
+        summaryCorrectCount += (user.q20 === CORRECT.q20) ? 1 : 0;
+        summaryCorrectCount += (user.q21 === CORRECT.q21) ? 1 : 0;
+        summaryCorrectCount += (user.q22 === CORRECT.q22) ? 1 : 0;
+        totalScore += summaryCorrectCount;
+        let summaryHtml = `<strong>📋 Summary answers (20–22)</strong><br>`;
+        summaryHtml += `<p><strong>20.</strong> Your: "${user.q20 || 'blank'}" → ${user.q20 === CORRECT.q20 ? '✓ Correct' : '✗ Wrong (correct: '+CORRECT.q20+')'}</p>`;
+        summaryHtml += `<div class="word-detail">📖 'microorganisms' — Section B: 'protected from the microorganisms that cause decay' → lack of protection leads to decay.</div>`;
+        summaryHtml += `<p><strong>21.</strong> Your: "${user.q21 || 'blank'}" → ${user.q21 === CORRECT.q21 ? '✓ Correct' : '✗ Wrong (correct: '+CORRECT.q21+')'}</p>`;
+        summaryHtml += `<div class="word-detail">📖 'reindeer' — Section C: 'Reindeer once congregated on these icy patches ... to escape biting insects'.</div>`;
+        summaryHtml += `<p><strong>22.</strong> Your: "${user.q22 || 'blank'}" → ${user.q22 === CORRECT.q22 ? '✓ Correct' : '✗ Wrong (correct: '+CORRECT.q22+')'}</p>`;
+        summaryHtml += `<div class="word-detail">📖 'insects' — Section C: 'escape biting insects'.</div>`;
+        const summaryExp = document.getElementById("exp-summary");
+        if (summaryExp) {
+            summaryExp.innerHTML = summaryHtml;
+            summaryExp.classList.add("show");
+        }
+
+        // MC 23-24
+        const selectedMC1 = user.mc1;
+        const correctSet1 = new Set(CORRECT.mc1_correct);
+        let mc1Score = 0;
+        selectedMC1.forEach(val => { if (correctSet1.has(val)) mc1Score++; });
+        if (mc1Score > 2) mc1Score = 2;
+        totalScore += mc1Score;
+        let mc1Explanation = `<strong>Questions 23–24 (choose TWO)</strong><br>Your selections: ${selectedMC1.length ? selectedMC1.join(', ') : 'none'} | Correct answers: B, C<br>`;
+        mc1Explanation += `<strong>Score: ${mc1Score}/2</strong><br><br>`;
+        mc1Explanation += `✅ B is correct: Section F states hunters kept venturing into mountains even during extreme cold.<br>`;
+        mc1Explanation += `✅ C is correct: Section E mentions 'few or no signs of activity during other periods' → low artefact count.<br>`;
+        mc1Explanation += `❌ A (false: artefacts include arrows, tools, not only skis), D (unreliable dating not mentioned), E (no comparison with other sites).`;
+        const expMC1 = document.getElementById("exp-23-24");
+        if (expMC1) { expMC1.innerHTML = mc1Explanation; expMC1.classList.add("show"); }
+
+        // MC 25-26
+        const selectedMC2 = user.mc2;
+        const correctSet2 = new Set(CORRECT.mc2_correct);
+        let mc2Score = 0;
+        selectedMC2.forEach(val => { if (correctSet2.has(val)) mc2Score++; });
+        if (mc2Score > 2) mc2Score = 2;
+        totalScore += mc2Score;
+        let mc2Explanation = `<strong>Questions 25–26 (choose TWO)</strong><br>Your selections: ${selectedMC2.length ? selectedMC2.join(', ') : 'none'} | Correct answers: A, C<br>`;
+        mc2Explanation += `<strong>Score: ${mc2Score}/2</strong><br><br>`;
+        mc2Explanation += `✅ A is correct: Section G mentions 'booming demand for hides and antlers' → hunters benefited.<br>`;
+        mc2Explanation += `✅ C is correct: Section G says 'plenty of goods travelled on overland routes' → not only ships.<br>`;
+        mc2Explanation += `❌ B, D, E are not supported by the passage.`;
+        const expMC2 = document.getElementById("exp-25-26");
+        if (expMC2) { expMC2.innerHTML = mc2Explanation; expMC2.classList.add("show"); }
+
+        document.getElementById("scoreDisplay").innerText = `${totalScore} / 13`;
+
+        // Disable all interactive after submit
+        document.querySelectorAll('.match-select, #inp-20, #inp-21, #inp-22, .mc-group input, .btn-submit').forEach(el => {
+            if (el.id !== "resetQuizBtn") el.disabled = true;
+        });
+        submitted = true;
+    }
+
+    function resetQuiz() {
+        submitted = false;
+        for (let i = 14; i <= 19; i++) {
+            const sel = document.querySelector(`.match-select[data-q="${i}"]`);
+            if (sel) sel.value = "";
+            const exp = document.getElementById(`exp-${i}`);
+            if (exp) exp.classList.remove("show");
+        }
+        for (let i = 20; i <= 22; i++) {
+            const inp = document.getElementById(`inp-${i}`);
+            if (inp) inp.value = "";
+        }
+        const summaryExpDiv = document.getElementById("exp-summary");
+        if (summaryExpDiv) summaryExpDiv.classList.remove("show");
+        document.querySelectorAll('#mc1-group input, #mc2-group input').forEach(cb => cb.checked = false);
+        const expMC1div = document.getElementById("exp-23-24");
+        if (expMC1div) expMC1div.classList.remove("show");
+        const expMC2div = document.getElementById("exp-25-26");
+        if (expMC2div) expMC2div.classList.remove("show");
+        document.querySelectorAll('.match-select, #inp-20, #inp-21, #inp-22, .mc-group input').forEach(el => el.disabled = false);
+        const submitBtn = document.getElementById("submitBtn");
+        if (submitBtn) submitBtn.disabled = false;
+        document.getElementById("scoreDisplay").innerText = "0 / 13";
+    }
+
+    // Initialize max-2 selection for both MCQ groups
+    setupMaxCheckboxGroup("mc1-group", 2);
+    setupMaxCheckboxGroup("mc2-group", 2);
+
+    document.getElementById("submitBtn")?.addEventListener("click", evaluateQuiz);
+    document.getElementById("resetQuizBtn")?.addEventListener("click", resetQuiz);
+</script>
+</body>
+</html>
